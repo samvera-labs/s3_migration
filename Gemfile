@@ -11,7 +11,7 @@ gem 'rails', "~> #{ENV['RAILS_VERSION']}.0" if ENV['RAILS_VERSION']
 group :development, :test do
   # Rails 7.2's JSON encoder passes JSON.generate a quirks_mode option that json 3 removed, so every to_json raises.
   # Drop this when the matrix moves to a Rails that supports json 3.
-  gem 'json', '< 3'
+  gem 'json', '< 4'
   gem 'pg'
   gem 'pry'
   gem 'rake'
